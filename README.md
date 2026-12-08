@@ -1,16 +1,18 @@
-## Hi there 👋
+### Hi, I'm Caleb 👋
+I'm a Business Intelligence Developer focused on dimensional data modeling, automated reporting, and Python analytics. I use this space to share end-to-end analytics projects and explore workflows combining SQL Server, Power BI, and Python.
 
-<!--
-**csconley83/csconley83** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🛠️ **Core Stack:** Power BI (DAX, Power Query), SQL Server (T-SQL), Python (Pandas, NumPy, Matplotlib/Seaborn)
+- 📊 **Focus Areas:** Data warehousing, star-schema modeling, ETL/ELT pipelines, and executive KPI storytelling
+- 📫 **Connect:** [LinkedIn](https://linkedin.com/in/calebsconley/)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧰 Technical Toolkit
+- **BI & Visualization:** Fabric, Power BI, DAX, Power Query (M), Paginated Reports, Excel
+- **Databases & Querying:** SQL Server, T-SQL (Stored Procedures, CTEs, Window Functions, Query Optimization)
+- **Programming & Analysis:** Python (Pandas, NumPy, Matplotlib, Seaborn), JupyterLab, Git
+
+---
+
+### 📂 Featured Analytics & BI Projects
+*Currently building out public case studies showcasing Python, T-SQL, and Power BI on open operational datasets—check back soon!*
